@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "169693426615",
+    "project_id": "careerpilot-ai-67b14",
+    "storage_bucket": "careerpilot-ai-67b14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169693426615:android:83ff99e0d798ff47952e32",
+        "android_client_info": {
+          "package_name": "com.example.careerpilot_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkDQZpY35LJ7sbV_NimQjQzwCtnp53OYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
